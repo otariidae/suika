@@ -6,7 +6,10 @@
 /pkg/
 /spec/reports/
 /tmp/
+/build/
+/dist/
 /node_modules/
+/examples/browser/suika.wasm
 
 # rspec failure tracking
 .rspec_status

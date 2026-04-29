@@ -10,12 +10,11 @@ module Suika
     DICTIONARY_KEY: String
     INT_MAX: untyped
 
-    attr_reader trie: ::DartsClone::DoubleArray
-
     # type feature = [Integer, Integer, Integer, String, String, String, String, String, String, String]
 
-    # def features: () -> Array[Array[feature]]
-    def features: () -> Array[Array[untyped]]
+    # def dict: () -> Hash[String, Array[feature]]
+    def dict: () -> Hash[String, Array[untyped]]
+    def max_word_len: () -> Integer
     # def unknowns: () -> Hash[String, Array[feature]]
     def unknowns: () -> Hash[String, Array[untyped]]
     def connect_cost: (Integer r_id, Integer l_id) -> Integer
